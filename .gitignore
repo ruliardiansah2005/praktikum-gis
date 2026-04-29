@@ -1,0 +1,17 @@
+#file python yang tidak perlu diacak
+_pycache_/
+*.pyc
+.env
+
+#file GIS berukuran Besar
+*.tif
+*.tiff
+*.img
+data/raw/
+
+#folder hasil output
+output/
+
+#file sistem operasi
+.DS_Store
+Thumbs.db
